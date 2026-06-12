@@ -1,0 +1,9 @@
+2026-06-12 06:35:44,502 INFO Job start
+2026-06-12 06:35:44,503 INFO Config loaded + validated: seed=42 window=5 version=v1
+2026-06-12 06:35:44,503 INFO Seed set to 42
+2026-06-12 06:35:44,521 INFO Loaded rows=10000 from input file data.csv
+2026-06-12 06:35:44,522 INFO Computed rolling mean with window=5
+2026-06-12 06:35:44,523 INFO Generated binary signal for 10000 rows
+2026-06-12 06:35:44,524 INFO Metrics summary rows_processed=10000 signal_rate=0.4989 latency_ms=21
+2026-06-12 06:35:44,524 INFO Job finished status=success
+2026-06-12 06:35:44,524 INFO Wrote metrics JSON to metrics.json
